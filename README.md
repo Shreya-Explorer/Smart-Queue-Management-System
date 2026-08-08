@@ -59,6 +59,6 @@ Smart-Queue-Management-System/
 
 ## Author
 
-**Shreya Raikar**
+**Shreya Raykar**
 
 BCA Student | Full Stack Web Development Project
