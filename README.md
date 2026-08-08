@@ -31,7 +31,7 @@ Smart-Queue-Management-System/
 ## Installation
 
 1. Clone the repository:
-   git clone https://github.com/your-username/smart-queue-management-system.git
+   git clone https://github.com/Shreya-Explorer/smart-queue-management-system.git
 
 2. Navigate to the project directory:
    cd smart-queue-management-system
